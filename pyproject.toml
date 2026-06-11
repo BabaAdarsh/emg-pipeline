@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emgpipe"
+version = "0.1.0"
+description = "Surface-EMG processing: filtering, envelopes, co-contraction, and muscle synergies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Adarsh Kumar", email = "adarsh.kumar@queensu.ca" }]
+keywords = ["EMG", "electromyography", "co-contraction", "muscle synergies", "motor control", "biosignals"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.21", "scipy>=1.7"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.4"]
+dev = ["pytest>=7.0", "matplotlib>=3.4"]
+
+[project.urls]
+Homepage = "https://github.com/BabaAdarsh/emg-pipeline"
+Author = "https://babaadarsh.github.io"
+
+[tool.setuptools.packages.find]
+include = ["emgpipe*"]
